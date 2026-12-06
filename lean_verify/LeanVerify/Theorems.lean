@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms tapir_forage_crawler_reentrancy_blocked
+#print axioms tapir_forage_crawler_underpaid_rejected
+#print axioms tapir_forage_crawler_zero_owner_rejected
+#print axioms tapir_forage_crawler_mint_preserves_cap
+#print axioms tapir_forage_crawler_mint_conserves_supply_diff
+end LeanVerify
